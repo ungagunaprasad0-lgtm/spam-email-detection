@@ -1,0 +1,7 @@
+fastapi>=0.115,<1
+uvicorn>=0.34,<1
+scikit-learn>=1.6,<1.14
+pandas>=2.2,<4
+nltk>=3.9,<4
+matplotlib>=3.10,<4
+joblib>=1.4,<2

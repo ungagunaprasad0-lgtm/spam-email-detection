@@ -1,0 +1,90 @@
+{
+  "trained_at": "2026-12-28T10:19:53.543315+00:00",
+  "model": "LogisticRegression",
+  "dataset_sha256": "71f3ca17e36585752eefaf3050311afb55215d2d89cb923a3acf5df52609bfde",
+  "train_rows": 3512,
+  "test_rows": 879,
+  "class_counts": {
+    "ham": 2676,
+    "spam": 1715
+  },
+  "cv_f1": 0.9714286726946089,
+  "test_metrics": {
+    "accuracy": 0.9806598407281001,
+    "precision": 0.9738372093023255,
+    "recall": 0.9766763848396501,
+    "f1": 0.975254730713246,
+    "confusion_matrix": [
+      [
+        527,
+        9
+      ],
+      [
+        8,
+        335
+      ]
+    ],
+    "class_order": [
+      "ham",
+      "spam"
+    ]
+  },
+  "python_version": "3.13.5",
+  "sklearn_version": "1.10.0",
+  "candidates": [
+    {
+      "parameters": {
+        "classifier": "MultinomialNB()",
+        "classifier__alpha": "0.1"
+      },
+      "mean_cv_f1": 0.9618616677440207
+    },
+    {
+      "parameters": {
+        "classifier": "MultinomialNB()",
+        "classifier__alpha": "0.5"
+      },
+      "mean_cv_f1": 0.9496668821374703
+    },
+    {
+      "parameters": {
+        "classifier": "MultinomialNB()",
+        "classifier__alpha": "1.0"
+      },
+      "mean_cv_f1": 0.9386907457551786
+    },
+    {
+      "parameters": {
+        "classifier": "LogisticRegression(max_iter=1500, random_state=42)",
+        "classifier__C": "1.0",
+        "classifier__class_weight": "None"
+      },
+      "mean_cv_f1": 0.9547281659763174
+    },
+    {
+      "parameters": {
+        "classifier": "LogisticRegression(max_iter=1500, random_state=42)",
+        "classifier__C": "1.0",
+        "classifier__class_weight": "balanced"
+      },
+      "mean_cv_f1": 0.9647352791865594
+    },
+    {
+      "parameters": {
+        "classifier": "LogisticRegression(max_iter=1500, random_state=42)",
+        "classifier__C": "4.0",
+        "classifier__class_weight": "None"
+      },
+      "mean_cv_f1": 0.9644681106976126
+    },
+    {
+      "parameters": {
+        "classifier": "LogisticRegression(max_iter=1500, random_state=42)",
+        "classifier__C": "4.0",
+        "classifier__class_weight": "balanced"
+      },
+      "mean_cv_f1": 0.9714286726946089
+    }
+  ],
+  "limitations": "Historical English email corpus; random split; near-duplicate threads may remain. Scores do not establish modern inbox performance. Probabilities are uncalibrated."
+}
